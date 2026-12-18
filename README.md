@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Visessvitia Nuon (tia): data engineering → machine learning → AI" width="100%"/>
+  <img src="./assets/banner.svg" alt="Visessvitia Nuon (tia): Data Science" width="100%"/>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@ $ cat tia.yaml
 name:      Visessvitia Nuon        # tia
 studying:  Information Systems + Data Analytics @ AUPP  (class of 2029)
 role:      Head of Research, AUPP Data Science Club
-path:      data engineering → machine learning → AI
+path:      Data Science
 goal:      build things Cambodia, and the world, actually use
 ```
 
@@ -24,9 +24,7 @@ goal:      build things Cambodia, and the world, actually use
 
 | project | what it does |
 |:--|:--|
-| [**asean-data-platform**](https://github.com/NUON-Visessvitia/asean-data-platform) | data pipeline for ASEAN development data |
-| [**Workflow-Dashboard**](https://github.com/NitorNg/Workflow-Dashboard) | desktop app that turns university assignments into tasks |
-| [**project-ai-builder**](https://github.com/NUON-Visessvitia/project-ai-builder) | prompt-to-website builder powered by AI agents |
+| [**Kestrel Studio**](https://github.com/NUON-Visessvitia/project-ai-builder) | prompt-to-website builder powered by AI agents |
 | [**sroulkit**](https://github.com/NUON-Visessvitia/sroulkit) | website for a motorcycle dealership in Phnom Penh |
 
 ### `$ stack --list`
