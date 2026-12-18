@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Visessvitia Nuon (tia): Data Science" width="100%"/>
+  <img src="./assets/banner.svg" alt="Visessvitia Nuon (tia): Future Machine Learning Engineer" width="100%"/>
 </p>
 
 <p align="center">
