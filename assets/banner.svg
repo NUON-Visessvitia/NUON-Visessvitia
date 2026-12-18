@@ -25,7 +25,7 @@ circle{transform-box:fill-box;transform-origin:center}
 <text x="64" y="214" class="mono" font-size="22" fill="#6EF2C0">aka tia<tspan class="caret" fill="#6EF2C0">_</tspan></text>
 </g>
 <g class="r3">
-<text x="64" y="268" class="mono" font-size="17" fill="#E8ECF1">Data Science</text>
+<text x="64" y="268" class="mono" font-size="17" fill="#E8ECF1">Future Machine Learning Engineer</text>
 <text x="64" y="312" class="mono" font-size="13" fill="#5B6573">11.5564° N · 104.9282° E — PHNOM PENH, CAMBODIA</text>
 </g>
 <line x1="770" y1="292" x2="1140" y2="292" stroke="#2A3340" stroke-width="1"/>
