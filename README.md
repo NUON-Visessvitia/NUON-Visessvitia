@@ -8,6 +8,11 @@
   <img src="https://img.shields.io/badge/status-shipping-0A0D12?style=flat-square&labelColor=0A0D12&color=6EF2C0" />
 </p>
 
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=NUON-Visessvitia&hide_border=true&background=0A0D12&ring=6EF2C0&fire=6EF2C0&currStreakNum=E8ECF1&sideNums=E8ECF1&currStreakLabel=6EF2C0&sideLabels=6EF2C0&dates=5B6573&stroke=1C232D" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NUON-Visessvitia&layout=compact&hide_border=true&bg_color=0A0D12&title_color=6EF2C0&text_color=E8ECF1" />
+</p>
+
 <br/>
 
 ```yaml
@@ -39,13 +44,6 @@ goal:      build things Cambodia, and the world, actually use
   <img src="https://img.shields.io/badge/TypeScript-0A0D12?style=for-the-badge&logo=typescript&logoColor=6EF2C0" />
   <img src="https://img.shields.io/badge/Claude_Code-0A0D12?style=for-the-badge&logo=anthropic&logoColor=6EF2C0" />
   <img src="https://img.shields.io/badge/Kaggle-0A0D12?style=for-the-badge&logo=kaggle&logoColor=6EF2C0" />
-</p>
-
-### `$ git log --stats`
-
-<p>
-  <img height="165" src="https://streak-stats.demolab.com?user=NUON-Visessvitia&hide_border=true&background=0A0D12&ring=6EF2C0&fire=6EF2C0&currStreakNum=E8ECF1&sideNums=E8ECF1&currStreakLabel=6EF2C0&sideLabels=6EF2C0&dates=5B6573&stroke=1C232D" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NUON-Visessvitia&layout=compact&hide_border=true&bg_color=0A0D12&title_color=6EF2C0&text_color=E8ECF1" />
 </p>
 
 <br/>
