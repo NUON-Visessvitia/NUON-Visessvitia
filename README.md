@@ -1,16 +1,55 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/banner.svg" alt="Visessvitia Nuon (tia): data engineering → machine learning → AI" width="100%"/>
+</p>
 
-<!--
-**NUON-Visessvitia/NUON-Visessvitia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://img.shields.io/badge/based_in-Phnom_Penh_🇰🇭-0A0D12?style=flat-square&labelColor=0A0D12&color=C6F432" />
+  <img src="https://img.shields.io/badge/AUPP-IS_+_Data_Analytics-0A0D12?style=flat-square&labelColor=0A0D12&color=C6F432" />
+  <img src="https://img.shields.io/badge/status-shipping-0A0D12?style=flat-square&labelColor=0A0D12&color=C6F432" />
+</p>
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```yaml
+$ cat tia.yaml
+
+name:      Visessvitia Nuon        # tia
+studying:  Information Systems + Data Analytics @ AUPP  (class of 2029)
+role:      Head of Research, AUPP Data Science Club
+path:      data engineering → machine learning → AI
+goal:      build things Cambodia, and the world, actually use
+```
+
+### `$ ls ./building`
+
+| project | what it does |
+|:--|:--|
+| [**asean-data-platform**](https://github.com/NUON-Visessvitia/asean-data-platform) | data pipeline for ASEAN development data |
+| [**Workflow-Dashboard**](https://github.com/NitorNg/Workflow-Dashboard) | desktop app that turns university assignments into tasks |
+| [**project-ai-builder**](https://github.com/NUON-Visessvitia/project-ai-builder) | prompt-to-website builder powered by AI agents |
+| [**sroulkit**](https://github.com/NUON-Visessvitia/sroulkit) | website for a motorcycle dealership in Phnom Penh |
+
+### `$ stack --list`
+
+<p>
+  <img src="https://img.shields.io/badge/Python-0A0D12?style=for-the-badge&logo=python&logoColor=C6F432" />
+  <img src="https://img.shields.io/badge/Pandas-0A0D12?style=for-the-badge&logo=pandas&logoColor=C6F432" />
+  <img src="https://img.shields.io/badge/NumPy-0A0D12?style=for-the-badge&logo=numpy&logoColor=C6F432" />
+  <img src="https://img.shields.io/badge/scikit--learn-0A0D12?style=for-the-badge&logo=scikitlearn&logoColor=C6F432" />
+  <img src="https://img.shields.io/badge/SQL-0A0D12?style=for-the-badge&logo=postgresql&logoColor=C6F432" />
+  <img src="https://img.shields.io/badge/Power_BI-0A0D12?style=for-the-badge&logo=powerbi&logoColor=C6F432" />
+  <img src="https://img.shields.io/badge/TypeScript-0A0D12?style=for-the-badge&logo=typescript&logoColor=C6F432" />
+  <img src="https://img.shields.io/badge/Claude_Code-0A0D12?style=for-the-badge&logo=anthropic&logoColor=C6F432" />
+  <img src="https://img.shields.io/badge/Kaggle-0A0D12?style=for-the-badge&logo=kaggle&logoColor=C6F432" />
+</p>
+
+### `$ git log --stats`
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NUON-Visessvitia&show_icons=true&hide_border=true&bg_color=0A0D12&title_color=C6F432&icon_color=C6F432&text_color=E8ECF1&hide_rank=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NUON-Visessvitia&layout=compact&hide_border=true&bg_color=0A0D12&title_color=C6F432&text_color=E8ECF1" />
+</p>
+
+<br/>
+
+<p align="center"><sub><code>r² = still training</code> · always learning, always shipping</sub></p>
